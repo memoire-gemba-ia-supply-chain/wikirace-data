@@ -1,26 +1,7 @@
 {
-  "lastUpdated": "2026-12-11T23:01:24.026129",
-  "totalEvents": 2,
+  "lastUpdated": "2026-12-12T21:48:11.416690",
+  "totalEvents": 1,
   "events": [
-    {
-      "id": "doi-inthanon-thailand-by-utmb-2026-12-11",
-      "name": "Doi Inthanon Thailand by UTMB",
-      "date": "2026-12-11",
-      "city": "Chiang Mai",
-      "country": "Thailand",
-      "countryCode": "TH",
-      "discipline": "Trail",
-      "distance": "Ultra Trail",
-      "elevationGain": 8000,
-      "description": "Major trail event in Chiang Mai, part of international circuits.",
-      "registrationUrl": "https://itra.run",
-      "imageUrl": "doi_inthanon_thailand_by_utmb",
-      "price": null,
-      "currency": null,
-      "registrationStatus": null,
-      "availableDistances": null,
-      "gpxUrl": null
-    },
     {
       "id": "trail-de-latlas-2026-12-12",
       "name": "Trail de l'Atlas",
@@ -41,7 +22,7 @@
       "gpxUrl": null
     }
   ],
-  "lastAudit": "2026-12-11T23:01:24.027298",
-  "gpxUpdate": "2026-12-11 23:01:24",
-  "lastValidation": "2026-12-11T23:01:24.058042"
+  "lastAudit": "2026-12-12T21:48:11.417959",
+  "gpxUpdate": "2026-12-12 21:48:11",
+  "lastValidation": "2026-12-12T21:48:11.522872"
 }
