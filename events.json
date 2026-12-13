@@ -1,28 +1,8 @@
 {
-  "lastUpdated": "2026-12-12T21:48:11.416690",
-  "totalEvents": 1,
-  "events": [
-    {
-      "id": "trail-de-latlas-2026-12-12",
-      "name": "Trail de l'Atlas",
-      "date": "2026-12-12",
-      "city": "Imlil",
-      "country": "Morocco",
-      "countryCode": "MA",
-      "discipline": "Trail",
-      "distance": "Ultra Trail",
-      "elevationGain": 2000,
-      "description": "Major trail event in Imlil, part of international circuits.",
-      "registrationUrl": "https://itra.run",
-      "imageUrl": "trail_de_l'atlas",
-      "price": null,
-      "currency": null,
-      "registrationStatus": null,
-      "availableDistances": null,
-      "gpxUrl": null
-    }
-  ],
-  "lastAudit": "2026-12-12T21:48:11.417959",
-  "gpxUpdate": "2026-12-12 21:48:11",
-  "lastValidation": "2026-12-12T21:48:11.522872"
+  "lastUpdated": "2026-12-13T21:05:09.419263",
+  "totalEvents": 0,
+  "events": [],
+  "lastAudit": "2026-12-13T21:05:09.420576",
+  "gpxUpdate": "2026-12-13 21:05:09",
+  "lastValidation": "2026-12-13T21:05:09.425073"
 }
